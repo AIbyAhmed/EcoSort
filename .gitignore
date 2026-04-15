@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments and local config
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test and lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Frontend / build output
+node_modules/
+dist/
+build/
+
+# ML experiment output and caches
+wandb/
+mlruns/
+lightning_logs/
+runs/
+outputs/
+artifacts/
+.cache/
+cache/
+
+# Downloaded datasets and temporary files
+data/
+datasets/
+downloads/
+tmp/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Saved model weights are intentionally NOT ignored by default.
+# Commit them if they are reasonably small, otherwise add download instructions.
